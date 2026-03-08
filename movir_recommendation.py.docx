@@ -1,0 +1,18 @@
+import pandas as pd
+
+# Load dataset
+data = pd.read_csv("dataset.csv")
+
+# Function to recommend movies
+def recommend_movie(genre):
+    recommended = data[data['genre'] == genre]
+    return recommended['movie']
+
+# User input
+genre_input = input("Enter genre (Action/Romance/Sci-Fi/Drama): ")
+
+movies = recommend_movie(genre_input)
+
+print("Recommended Movies:")
+for movie in movies:
+    print(movie)s

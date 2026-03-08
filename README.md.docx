@@ -1,0 +1,22 @@
+# Movie Recommendation System
+
+## Description
+This project recommends movies based on the genre selected by the user. 
+It uses Python and a dataset to suggest movies.
+
+## Features
+- Movie recommendation by genre
+- Simple dataset analysis
+- Beginner machine learning project
+
+## Technologies Used
+Python
+Pandas
+
+## Files
+dataset.csv – movie dataset
+movie_recommendation.py – Python code
+
+## Author
+Pragadhisri
+CSE – Artificial Intelligence and Machine Learning
